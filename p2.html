@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Rectangle Challenge</title>
+    <style>
+        body {
+            font-family: monospace; 
+            white-space: pre;    
+        }
+    </style>
+</head>
+<body>
+    <h2>Rectangle Output</h2>
+    <pre id="rectangle"></pre>
+
+    <script>
+        function challenge1(width, height) {
+            let rectangleString = '';
+
+            for (let i = 0; i < height; i++) {
+                for (let j = 0; j < width; j++) {
+                    rectangleString += '*';
+                }
+                rectangleString += '\n';
+            }
+
+            return rectangleString;
+        }
+
+        // let output = challenge1(5, 3); 1
+        // let output = challenge1(3,4); 2
+        // let output = challenge1(5,2); 3
+        // let output = challenge1(5,-2); 4
+
+        document.getElementById('rectangle').textContent = output;
+        console.log(output);
+    </script>
+</body>
+</html>
+
